@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pandas
+yfinance
+snscrape
+textblob
+scikit-learn
+joblib
+pandas_ta
