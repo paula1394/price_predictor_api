@@ -7,3 +7,4 @@ textblob
 scikit-learn
 joblib
 pandas_ta
+setuptools
